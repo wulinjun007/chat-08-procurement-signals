@@ -105,7 +105,10 @@
 - 拆账台：贴公告正文或「主要标的信息」表格 → 识别项目、采购方、供应商、期限、所有金额及其性质（成交 / 预算 / 报价 / 合同上限），判断能否算单价，给出风险提示；自动遮盖电话和联系人姓名；可记入本机台账。
 - 台账：29 条，可按行业、地区、核验状态筛选，只看能算单价的条目，导出 CSV。
 - 数据：data/ledger.json、data/ocds-releases.json（OCDS 1.1，官方 schema 校验通过）。
-- 插图 2 张，均标「AI 生成」：media/hero-ai.svg、media/lab-ai.svg（JPEG 内嵌在 SVG 里，便于纯文本推送）。
+- v2 页面（2026-12-17）：Apple Slides 式深色 Bento 数据叙事；五行业对数刻度分布图、626.6 万拆账收据、职校 5 次信号、全球 OCDS 字段流、20 个 GitHub 仓库评分榜、5 轮修改与验证时间线。全部可视化使用内联 SVG / HTML，不依赖 AI 生成插图或外部 CDN。
+- 分享封面：media/og-cover.png（1200×630）；站点图标：media/favicon.svg。
+- 构建：python3 _gen_site.py（旧版生成器保留在 _gen_site_legacy.py）。
+- 页面检查：trials/v2_check.mjs / trials/v2_result.json（无头 Chrome；34/34 通过，axe WCAG 2.1 AA 0 违规，1440px 与 390px 无横向溢出）。
 - Pages 只从 gh-pages 分支发布，带 .nojekyll；不用 Actions。
 
 ## 06 100 倍放大（只分析，不改代码）
