@@ -1,0 +1,87 @@
+{
+ "at": "2026-12-17T07:08:58.404036+00:00",
+ "cn2an_version": "0.5.24",
+ "cn2an_cases": [
+  {
+   "in": "陆佰贰拾陆万陆仟",
+   "want": 6266000,
+   "got": 6266000,
+   "ok": true
+  },
+  {
+   "in": "贰亿叁仟伍佰玖拾贰万",
+   "want": 235920000,
+   "got": 235920000,
+   "ok": true
+  },
+  {
+   "in": "伍拾捌万肆仟肆佰",
+   "want": 584400,
+   "got": 584400,
+   "ok": true
+  },
+  {
+   "in": "二百四十九万七千",
+   "want": 2497000,
+   "got": 2497000,
+   "ok": true
+  },
+  {
+   "in": "一亿四千九百六十万",
+   "want": 149600000,
+   "got": 149600000,
+   "ok": true
+  }
+ ],
+ "cn2an_transform": "中标金额6266000元，交付期90日历日",
+ "site_parser": [
+  6266000,
+  235920000,
+  584400,
+  2497000,
+  149600000
+ ],
+ "site_parser_ok": 5,
+ "ocdskit": {
+  "releases": 28,
+  "compiled_outputs": 28,
+  "records": 28,
+  "stderr": "",
+  "rc": 0,
+  "sample_compiled_keys": [
+   "awards",
+   "buyer",
+   "date",
+   "id",
+   "initiationType",
+   "ocid",
+   "tag",
+   "tender"
+  ],
+  "R16_award_value": {
+   "amount": 6266000,
+   "currency": "CNY"
+  },
+  "R16_item_unit_values": [
+   {
+    "amount": 3150000,
+    "currency": "CNY"
+   },
+   {
+    "amount": 3116000,
+    "currency": "CNY"
+   }
+  ]
+ },
+ "versions": {
+  "cn2an": "0.5.24",
+  "ocdskit": "1.7.0"
+ },
+ "ocds_schema": {
+  "at": "2026-12-17T07:08:59.294278+00:00",
+  "schema": "https://standard.open-contracting.org/schema/1__1__5/release-schema.json",
+  "releases": 28,
+  "valid": 28,
+  "errors": {}
+ }
+}

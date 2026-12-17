@@ -1,0 +1,103 @@
+{
+ "at": "2026-12-17T07:14:18.858Z",
+ "base": "http://127.0.0.1:47108/",
+ "passed": 19,
+ "total": 19,
+ "checks": [
+  {
+   "name": "台账显示 29 条",
+   "ok": true,
+   "detail": "29 条"
+  },
+  {
+   "name": "示例 1（西工大）：主金额 626.6 万元并列出两项单价",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "示例 2：判为预算并禁止总价除总数",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "示例 2：结果里不出现电话和联系人，供应商写「尚未定标」",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "示例 4：大写金额 → 58.44 万元，单价 487 元",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "记入台账后多 1 条，刷新后仍在",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "刷新后本机记录保留",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "筛选「原文核对」只剩 1 条",
+   "ok": true,
+   "detail": "1 条"
+  },
+  {
+   "name": "预算和合同上限条目不标成「整包」",
+   "ok": true,
+   "detail": "仅上限,仅预算,仅预算,仅上限,仅上限"
+  },
+  {
+   "name": "「只看能算单价」筛出单品类或逐项给价的条目",
+   "ok": true,
+   "detail": "4 条"
+  },
+  {
+   "name": "导出 CSV 行数与筛选一致",
+   "ok": true,
+   "detail": "7 行"
+  },
+  {
+   "name": "清空本机条目后回到 29 条",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "全部图片加载成功",
+   "ok": true,
+   "detail": "23 张"
+  },
+  {
+   "name": "axe（WCAG 2.1 AA）无违规",
+   "ok": true,
+   "detail": "0 项违规，30 条规则通过"
+  },
+  {
+   "name": "1280px 页面脚本错误为 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "对外请求为 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "没有 4xx/5xx 资源",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "390px 页面无横向溢出",
+   "ok": true,
+   "detail": "scrollWidth 390 / 视口 390"
+  },
+  {
+   "name": "390px 页面脚本错误为 0",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

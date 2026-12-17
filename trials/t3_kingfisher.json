@@ -1,0 +1,21 @@
+{
+ "status": "实测受限",
+ "reason": "pip install -r requirements.txt 失败：psycopg2 需要 pg_config（箱内没有 PostgreSQL 开发包）；按限速规则也不实际抓取第三方平台",
+ "spider_files": 109,
+ "eu_like": [
+  "european_dynamics_base",
+  "european_dynamics_saas_base"
+ ],
+ "china_like": [],
+ "usa_like": [
+  "united_states_portland"
+ ],
+ "head": "84a11c5 2026-12-12T01:28:08-05:00",
+ "cmds": [
+  "git clone --depth 1 https://github.com/open-contracting/kingfisher-collect.git",
+  "cd kingfisher-collect && sudo apt-get install -y libpq-dev && python3 -m venv .v && . .v/bin/activate && pip install -r requirements.txt",
+  "scrapy list | grep -E 'european|united_states|united_kingdom'",
+  "scrapy crawl united_kingdom_fts -a from_date=2026-12-01 -s DOWNLOAD_DELAY=3   # 先读目标站 robots.txt 和使用条款"
+ ],
+ "finding": "109 个爬虫文件里没有中国政府采购网、全国公共资源交易平台、TED、SAM.gov 的专用爬虫（只有 european_dynamics 基类、英国 FTS、美国 Portland 等），对本方向的五个平台不能直接用"
+}

@@ -1,0 +1,57 @@
+// t5：页面与拆账台检查。node t5_page.mjs <baseUrl> <out.json> [shotDir]
+import { chromium } from "playwright-core"; import fs from "node:fs";
+const base = process.argv[2] || "http://127.0.0.1:47108/"; const outF = process.argv[3] || "t5_result.json"; const shots = process.argv[4];
+const browser = await chromium.launch({ executablePath: process.env.HOME + "/.cache/ms-playwright/chromium-1259/chrome-linux64/chrome" });
+const checks = []; const ok = (name, cond, detail) => checks.push({ name, ok: !!cond, detail: detail || "" });
+const host = new URL(base).host;
+async function open(w, h) {
+  const ctx = await browser.newContext({ viewport: { width: w, height: h }, acceptDownloads: true }); const p = await ctx.newPage();
+  const errs = [], ext = [], bad = [];
+  p.on("pageerror", e => errs.push(e.message)); p.on("request", q => { const u = new URL(q.url()); if (!["data:", "blob:"].includes(u.protocol) && u.host !== host) ext.push(q.url()); });
+  p.on("response", r => { if (r.status() >= 400 && !r.url().endsWith("favicon.ico")) bad.push(r.status() + " " + r.url()); });
+  await p.goto(base, { waitUntil: "networkidle" }); await p.waitForFunction(() => document.querySelectorAll("#l-body tr").length > 0);
+  return { ctx, p, errs, ext, bad };
+}
+const A = await open(1280, 900); const p = A.p;
+const n0 = (await p.$$("#l-body tr")).length; ok("台账显示 29 条", n0 === 29, n0 + " 条");
+await p.click(".smp >> nth=0"); await p.waitForSelector(".voucher");
+let txt = await p.textContent("#p-out");
+ok("示例 1（西工大）：主金额 626.6 万元并列出两项单价", /626\.6 万元/.test(txt) && /315 万元/.test(txt) && /311\.6 万元/.test(txt));
+await p.click(".smp >> nth=1"); txt = await p.textContent("#p-out");
+ok("示例 2：判为预算并禁止总价除总数", /预算/.test(txt) && /3 类标的/.test(txt) && /整包/.test(await p.textContent(".seal")));
+ok("示例 2：结果里不出现电话和联系人，供应商写「尚未定标」", !/88888888|王老师/.test(txt) && /尚未定标/.test(txt));
+await p.click(".smp >> nth=3"); txt = await p.textContent("#p-out");
+ok("示例 4：大写金额 → 58.44 万元，单价 487 元", /58\.44 万元/.test(txt) && /487 元/.test(txt));
+await p.click("#p-add"); await p.waitForTimeout(200);
+const n1 = (await p.$$("#l-body tr")).length; ok("记入台账后多 1 条，刷新后仍在", n1 === 30);
+await p.reload({ waitUntil: "networkidle" }); await p.waitForFunction(() => document.querySelectorAll("#l-body tr").length > 0);
+ok("刷新后本机记录保留", (await p.$$("#l-body tr")).length === 30);
+await p.selectOption("#l-ver", "原文核对"); const nv = (await p.$$("#l-body tr")).length; ok("筛选「原文核对」只剩 1 条", nv === 1, nv + " 条");
+await p.selectOption("#l-ver", ""); const pills = await p.$$eval("#l-body .p-no", e => e.map(x => x.textContent)); ok("预算和合同上限条目不标成「整包」", pills.includes("仅预算") && pills.includes("仅上限"), pills.filter(x => x !== "整包").join(","));
+await p.selectOption("#l-ver", ""); await p.check("#l-unit"); const nu = await p.$$eval("#l-body tr", t => t.length);
+ok("「只看能算单价」筛出单品类或逐项给价的条目", nu >= 4 && nu < 30, nu + " 条");
+await p.uncheck("#l-unit"); await p.selectOption("#l-ind", "汽车HMI");
+const [dl] = await Promise.all([p.waitForEvent("download"), p.click("#l-csv")]);
+const csv = fs.readFileSync(await dl.path(), "utf8"); const cr = csv.trim().split("\n").length - 1;
+ok("导出 CSV 行数与筛选一致", cr === (await p.$$("#l-body tr")).length, cr + " 行");
+await p.selectOption("#l-ind", ""); await p.click("#l-clear"); ok("清空本机条目后回到 29 条", (await p.$$("#l-body tr")).length === 29);
+if (shots) { fs.mkdirSync(shots, { recursive: true }); await p.click(".smp >> nth=1"); await p.locator("#tool").screenshot({ path: shots + "/02-tool.png" }); await p.screenshot({ path: shots + "/01-top.png" }); await p.locator("table.ledger").screenshot({ path: shots + "/03-ledger.png" }); }
+await p.evaluate(() => { document.querySelectorAll("img").forEach(i => i.loading = "eager"); window.scrollTo(0, document.body.scrollHeight); }); await p.waitForTimeout(1500);
+const bad = await p.$$eval("img", els => els.filter(e => !e.complete || e.naturalWidth === 0).map(e => e.getAttribute("src")));
+ok("全部图片加载成功", bad.length === 0, (await p.$$("img")).length + " 张" + (bad.length ? "，失败：" + bad.join(",") : ""));
+await p.addScriptTag({ content: fs.readFileSync(new URL("../../07-i18n-render-db/trials/node_modules/axe-core/axe.min.js", import.meta.url), "utf8") });
+const ax = await p.evaluate(async () => { const r = await axe.run(document, { runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21aa"] } }); return { v: r.violations.map(v => v.id + "(" + v.nodes.length + ")"), d: r.violations.flatMap(v => v.nodes.slice(0, 3).map(n => n.target.join(" ") + " " + (n.any[0]?.message || "").slice(0, 90))), passes: r.passes.length }; });
+ok("axe（WCAG 2.1 AA）无违规", ax.v.length === 0, ax.v.length ? ax.v.join(", ") + " | " + ax.d.join(" | ") : "0 项违规，" + ax.passes + " 条规则通过");
+ok("1280px 页面脚本错误为 0", A.errs.length === 0, A.errs.join(" | ").slice(0, 200));
+ok("对外请求为 0", A.ext.length === 0, A.ext.slice(0, 3).join(" "));
+ok("没有 4xx/5xx 资源", A.bad.length === 0, A.bad.slice(0, 3).join(" "));
+await A.ctx.close();
+const B = await open(390, 844);
+const sw = await B.p.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
+ok("390px 页面无横向溢出", sw[0] <= sw[1], "scrollWidth " + sw[0] + " / 视口 " + sw[1]);
+if (shots) await B.p.screenshot({ path: shots + "/04-mobile.png" });
+ok("390px 页面脚本错误为 0", B.errs.length === 0);
+await B.ctx.close(); await browser.close();
+const res = { at: new Date().toISOString(), base, passed: checks.filter(c => c.ok).length, total: checks.length, checks };
+fs.writeFileSync(new URL("./" + outF, import.meta.url), JSON.stringify(res, null, 1));
+console.log(res.passed + "/" + res.total); for (const c of checks) console.log(c.ok ? "PASS" : "FAIL", c.name, c.detail);

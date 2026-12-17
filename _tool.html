@@ -1,0 +1,17 @@
+<p>把一条公告的正文，或者公告里的「主要标的信息」表格贴到左边。右边会告诉你：金额是什么性质、能不能算单价、要注意什么。电话和联系人姓名会被自动遮盖。全部在你的浏览器里完成，不上传。</p>
+<div class="tool" id="tool">
+<div class="split">
+<div class="inp"><label for="p-text" class="lab">公告文字</label><textarea id="p-text" rows="14" placeholder="例：采购项目名称 | …&#10;中标（成交）金额：…（万元）"></textarea>
+<div class="lab">示例</div><div id="p-samples" class="smps"></div>
+<label class="lab" for="p-ind">记入台账时归到</label><select id="p-ind"><option>机器人</option><option selected>汽车HMI</option><option>游戏</option><option>设计服务</option><option>AI应用</option></select></div>
+<div id="p-out" aria-live="polite"></div>
+</div></div>
+<h3>台账</h3>
+<div class="ctrl"><label>行业<select id="l-ind"><option value="">全部</option><option>机器人</option><option>汽车HMI</option><option>游戏</option><option>设计服务</option><option>AI应用</option></select></label>
+<label>地区<select id="l-reg"><option value="">全部</option><option value="CN">中国</option><option value="US">美国</option></select></label>
+<label>核验<select id="l-ver"><option value="">全部</option><option>原文核对</option><option>检索到标题</option><option>未核验</option><option>我粘贴的</option></select></label>
+<label class="chk"><input type="checkbox" id="l-unit"> 只看能算单价的</label></div>
+<p class="sum" id="l-sum"></p>
+<div class="bt" id="l-bt" aria-label="采购方类型分布"></div>
+<div class="tbl" tabindex="0" role="region" aria-label="台账"><table class="ledger"><thead><tr><th>编号</th><th>行业</th><th>采购方 / 项目</th><th>供应商</th><th>金额</th><th>分项</th><th>单价</th><th>核验</th><th>备注</th></tr></thead><tbody id="l-body"></tbody></table></div>
+<div class="btns"><button type="button" id="l-csv">导出当前筛选 CSV</button><button type="button" class="ghost" id="l-clear">清空我记入的条目</button></div>

@@ -1,0 +1,1031 @@
+{
+ "uri": "https://wulinjun007.github.io/chat-08-procurement-signals/data/ocds-releases.json",
+ "publishedDate": "2026-12-17T00:00:00+08:00",
+ "version": "1.1",
+ "publisher": {
+  "name": "chat-08 demo（数据来自用户 Grok 对话，大部分未核验）"
+ },
+ "releases": [
+  {
+   "ocid": "ocds-demo08-R01",
+   "id": "ocds-demo08-R01-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "宜宾市高铁南片区合创能源管理有限公司"
+   },
+   "tender": {
+    "id": "ocds-demo08-R01-tender",
+    "title": "具身智能本体及相关设备采购项目",
+    "items": [
+     {
+      "id": "1",
+      "description": "轮式机器人",
+      "quantity": 380,
+      "unit": {
+       "name": "台"
+      }
+     },
+     {
+      "id": "2",
+      "description": "重载机器人",
+      "quantity": 80,
+      "unit": {
+       "name": "台"
+      }
+     },
+     {
+      "id": "3",
+      "description": "机器狗",
+      "quantity": 10,
+      "unit": {
+       "name": "台"
+      }
+     },
+     {
+      "id": "4",
+      "description": "机器人零售舱",
+      "quantity": 30,
+      "unit": {
+       "name": "套"
+      }
+     }
+    ]
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "pending",
+     "value": {
+      "amount": 235920000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "北京银河通用机器人有限公司"
+      }
+     ],
+     "items": [
+      {
+       "id": "1",
+       "description": "轮式机器人",
+       "quantity": 380,
+       "unit": {
+        "name": "台"
+       }
+      },
+      {
+       "id": "2",
+       "description": "重载机器人",
+       "quantity": 80,
+       "unit": {
+        "name": "台"
+       }
+      },
+      {
+       "id": "3",
+       "description": "机器狗",
+       "quantity": 10,
+       "unit": {
+        "name": "台"
+       }
+      },
+      {
+       "id": "4",
+       "description": "机器人零售舱",
+       "quantity": 30,
+       "unit": {
+        "name": "套"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R02",
+   "id": "ocds-demo08-R02-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "复旦大学"
+   },
+   "tender": {
+    "id": "ocds-demo08-R02-tender",
+    "title": "多构型具身智能机器人采购"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 900000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "上海睿炅智能科技有限公司"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R03",
+   "id": "ocds-demo08-R03-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "兰州大学"
+   },
+   "tender": {
+    "id": "ocds-demo08-R03-tender",
+    "title": "高动态全尺寸人形机器人",
+    "items": [
+     {
+      "id": "1",
+      "description": "人形机器人（乐聚 KUA-C1.C）",
+      "quantity": 1,
+      "unit": {
+       "name": "套"
+      }
+     }
+    ]
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 775600,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "甘肃启星智"
+      }
+     ],
+     "items": [
+      {
+       "id": "1",
+       "description": "人形机器人（乐聚 KUA-C1.C）",
+       "quantity": 1,
+       "unit": {
+        "name": "套"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R04",
+   "id": "ocds-demo08-R04-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "山东科技职业大学"
+   },
+   "tender": {
+    "id": "ocds-demo08-R04-tender",
+    "title": "具身智能人形机器人群"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 1479800,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "大技狮（北京）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R05",
+   "id": "ocds-demo08-R05-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "大连理工大学"
+   },
+   "tender": {
+    "id": "ocds-demo08-R05-tender",
+    "title": "人形机器人巡检与制造计划调度装置"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 5840000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "美云智数"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R06",
+   "id": "ocds-demo08-R06-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "乌鲁木齐铁路公安局"
+   },
+   "tender": {
+    "id": "ocds-demo08-R06-tender",
+    "title": "安防巡检机器人租赁服务"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 384700,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "深圳深充绿能"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R07",
+   "id": "ocds-demo08-R07-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "齐鲁工业大学"
+   },
+   "tender": {
+    "id": "ocds-demo08-R07-tender",
+    "title": "创新机器人套件"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 735500,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "山东辐凑电子"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R08",
+   "id": "ocds-demo08-R08-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "中国软件评测中心"
+   },
+   "tender": {
+    "id": "ocds-demo08-R08-tender",
+    "title": "工业机器人（人形）可靠性及智能化综合测评系统（分包一）"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 1498000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "（对话未给出）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R09",
+   "id": "ocds-demo08-R09-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "中国软件评测中心"
+   },
+   "tender": {
+    "id": "ocds-demo08-R09-tender",
+    "title": "工业机器人（人形）可靠性及智能化综合测评系统（分包二）"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 2687000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "（对话未给出）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R10",
+   "id": "ocds-demo08-R10-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "U.S. Army"
+   },
+   "tender": {
+    "id": "ocds-demo08-R10-tender",
+    "title": "Autonomous Transport Vehicle System（ATV-S）"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 605700000,
+      "currency": "USD"
+     },
+     "suppliers": [
+      {
+       "name": "Carnegie Robotics"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R11",
+   "id": "ocds-demo08-R11-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "深圳鹏城技师学院"
+   },
+   "tender": {
+    "id": "ocds-demo08-R11-tender",
+    "title": "新能源汽车学院智能座舱控制技术实训设备"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 2497000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "广州慧谷动力"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R12",
+   "id": "ocds-demo08-R12-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "福州职业技术学院"
+   },
+   "tender": {
+    "id": "ocds-demo08-R12-tender",
+    "title": "新能源汽车技术实训基地"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 1440000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "重庆柴高科技"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R13",
+   "id": "ocds-demo08-R13-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "湘西民族职业技术学院"
+   },
+   "tender": {
+    "id": "ocds-demo08-R13-tender",
+    "title": "智能网联汽车技术 ADAS 及智能座舱项目"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 776000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "惠州翼能"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R14",
+   "id": "ocds-demo08-R14-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "河南交通职业技术学院"
+   },
+   "tender": {
+    "id": "ocds-demo08-R14-tender",
+    "title": "智能网联汽车技术实训中心及智能座舱实训功能区"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 1232000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "河南双熙科技"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R15",
+   "id": "ocds-demo08-R15-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "天津现代职业技术学院"
+   },
+   "tender": {
+    "id": "ocds-demo08-R15-tender",
+    "title": "智能网联车路协同与智能座舱实训平台"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 1120000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "和瑞智信"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R16",
+   "id": "ocds-demo08-R16-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "西北工业大学"
+   },
+   "tender": {
+    "id": "ocds-demo08-R16-tender",
+    "title": "多形态智能机器人集群与鸿蒙智能座舱实验台项目",
+    "items": [
+     {
+      "id": "1",
+      "description": "多形态智能机器人集群",
+      "quantity": 1,
+      "unit": {
+       "name": "套",
+       "value": {
+        "amount": 3150000,
+        "currency": "CNY"
+       }
+      }
+     },
+     {
+      "id": "2",
+      "description": "鸿蒙智能座舱实验台",
+      "quantity": 1,
+      "unit": {
+       "name": "套",
+       "value": {
+        "amount": 3116000,
+        "currency": "CNY"
+       }
+      }
+     }
+    ]
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 6266000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "无锡泛太科技有限公司"
+      }
+     ],
+     "items": [
+      {
+       "id": "1",
+       "description": "多形态智能机器人集群",
+       "quantity": 1,
+       "unit": {
+        "name": "套",
+        "value": {
+         "amount": 3150000,
+         "currency": "CNY"
+        }
+       }
+      },
+      {
+       "id": "2",
+       "description": "鸿蒙智能座舱实验台",
+       "quantity": 1,
+       "unit": {
+        "name": "套",
+        "value": {
+         "amount": 3116000,
+         "currency": "CNY"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R17",
+   "id": "ocds-demo08-R17-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "长春市第一中等专业学校"
+   },
+   "tender": {
+    "id": "ocds-demo08-R17-tender",
+    "title": "动漫与游戏设计专业数字动画制作实训中心"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 876000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "吉林省政一科技"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R18",
+   "id": "ocds-demo08-R18-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "江苏省淮海技师学院"
+   },
+   "tender": {
+    "id": "ocds-demo08-R18-tender",
+    "title": "3D 数字游戏艺术一体化实训室"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 1200000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "中电鸿信"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R19",
+   "id": "ocds-demo08-R19-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "北京某院校（对话未写全称）"
+   },
+   "tender": {
+    "id": "ocds-demo08-R19-tender",
+    "title": "数字媒体艺术设计专业群·数字文创制作实训室"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 2362400,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "北京神州有为"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R20",
+   "id": "ocds-demo08-R20-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "郑州航空港经济综合实验区"
+   },
+   "tender": {
+    "id": "ocds-demo08-R20-tender",
+    "title": "视觉识别系统（VI）设计"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 4000000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "中国美术学院"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R21",
+   "id": "ocds-demo08-R21-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "深圳前海"
+   },
+   "tender": {
+    "id": "ocds-demo08-R21-tender",
+    "title": "2026 年前海 LOGO 及 VI 设计服务"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 430000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "深圳市亚洲铜设计顾问"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R22",
+   "id": "ocds-demo08-R22-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "中央民族大学"
+   },
+   "tender": {
+    "id": "ocds-demo08-R22-tender",
+    "title": "《龟兹题材舞台剧》视觉设计制作服务"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 400000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "深圳市时间码科技"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R23",
+   "id": "ocds-demo08-R23-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "浙江工商大学"
+   },
+   "tender": {
+    "id": "ocds-demo08-R23-tender",
+    "title": "科创大楼整体文化品牌视觉系统专项设计"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 572000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "联合体"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R25",
+   "id": "ocds-demo08-R25-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "天津市武清区数据产业发展有限公司"
+   },
+   "tender": {
+    "id": "ocds-demo08-R25-tender",
+    "title": "词元工厂 MaaS 平台和应用建设项目"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "pending",
+     "value": {
+      "amount": 149600000,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "北京智谱华章科技股份有限公司"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R26",
+   "id": "ocds-demo08-R26-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "华泰证券"
+   },
+   "tender": {
+    "id": "ocds-demo08-R26-tender",
+    "title": "AI 代码助手软件",
+    "items": [
+     {
+      "id": "1",
+      "description": "AI 代码助手许可（第一年）",
+      "quantity": 1200,
+      "unit": {
+       "name": "个"
+      }
+     }
+    ]
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 584400,
+      "currency": "CNY"
+     },
+     "suppliers": [
+      {
+       "name": "阿里云计算"
+      }
+     ],
+     "items": [
+      {
+       "id": "1",
+       "description": "AI 代码助手许可（第一年）",
+       "quantity": 1200,
+       "unit": {
+        "name": "个"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R27",
+   "id": "ocds-demo08-R27-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "planning"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "中国人民银行征信中心"
+   },
+   "tender": {
+    "id": "ocds-demo08-R27-tender",
+    "title": "2026 年 AI 开发管理平台"
+   },
+   "planning": {
+    "budget": {
+     "amount": {
+      "amount": 2600000,
+      "currency": "CNY"
+     }
+    }
+   }
+  },
+  {
+   "ocid": "ocds-demo08-R28",
+   "id": "ocds-demo08-R28-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "CFTC（美国商品期货交易委员会）"
+   },
+   "tender": {
+    "id": "ocds-demo08-R28-tender",
+    "title": "Claude for Government（经 Carahsoft）"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 9450000,
+      "currency": "USD"
+     },
+     "suppliers": [
+      {
+       "name": "Carahsoft"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-demo08-R29",
+   "id": "ocds-demo08-R29-01",
+   "date": "2026-12-17T00:00:00+08:00",
+   "tag": [
+    "award"
+   ],
+   "initiationType": "tender",
+   "buyer": {
+    "name": "DCSA（美国国防反情报与安全局）"
+   },
+   "tender": {
+    "id": "ocds-demo08-R29-tender",
+    "title": "供应商风险 AI 审查"
+   },
+   "awards": [
+    {
+     "id": "1",
+     "status": "active",
+     "value": {
+      "amount": 41300000,
+      "currency": "USD"
+     },
+     "suppliers": [
+      {
+       "name": "（对话未给出）"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
