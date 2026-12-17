@@ -1,0 +1,179 @@
+{
+ "at": "2026-12-17T15:16:58.209Z",
+ "base": "http://127.0.0.1:4873/",
+ "passed": 34,
+ "total": 34,
+ "axe_violations": 0,
+ "checks": [
+  {
+   "name": "首屏主标题与首屏拆账示例渲染",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "SVG 行业分布图与证据条渲染",
+   "ok": true,
+   "detail": "24 个数据点"
+  },
+  {
+   "name": "台账显示 29 条",
+   "ok": true,
+   "detail": "29 条"
+  },
+  {
+   "name": "示例 1（西工大）：626.6 万元 + 两项分项单价 + 可拆",
+   "ok": true,
+   "detail": "拆账结果性质 / 单价判断可拆项目西北工业大学多形态智能机器人集群与鸿蒙智能座舱实验台项目采购方西北工业大学供应商无锡泛太科技有限公司期限未识别主金额626.6 万元 中标/成交公告里一共识别到 2 处金额：总中标金额 626.6 万元中标"
+  },
+  {
+   "name": "示例 2：判为预算并禁止总价除总数",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "示例 2：不出现电话/联系人，供应商写「尚未定标」",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "示例 3（IDIQ）：识别为合同上限 $120.5M",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "示例 4：大写金额 → 58.44 万元，单价 487 元",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "记入台账后多 1 条",
+   "ok": true,
+   "detail": "30 条"
+  },
+  {
+   "name": "刷新后本机记录保留",
+   "ok": true,
+   "detail": "30 条"
+  },
+  {
+   "name": "筛选「原文核对」只剩 1 条",
+   "ok": true,
+   "detail": "1 条"
+  },
+  {
+   "name": "预算和合同上限不标成「整包」",
+   "ok": true,
+   "detail": "整包,仅上限,仅预算"
+  },
+  {
+   "name": "「只看能算单价」筛出 4 条",
+   "ok": true,
+   "detail": "4 条"
+  },
+  {
+   "name": "导出 CSV 行数与筛选一致",
+   "ok": true,
+   "detail": "7 行 / 页面 7 行"
+  },
+  {
+   "name": "清空本机条目后回到 29 条",
+   "ok": true,
+   "detail": "29 条"
+  },
+  {
+   "name": "仓库筛选「实测通过」= 3",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "name": "仓库筛选「实测受限」= 1",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "仓库筛选「源码可见」= 16",
+   "ok": true,
+   "detail": "16"
+  },
+  {
+   "name": "仓库筛选「全部」= 20",
+   "ok": true,
+   "detail": "20"
+  },
+  {
+   "name": "仓库行可展开并链接到 GitHub",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "五个行业汇总表可展开（5 行）",
+   "ok": true,
+   "detail": "5 行"
+  },
+  {
+   "name": "图片全部加载成功（无损坏图片）",
+   "ok": true,
+   "detail": "坏图 0；内联 SVG 25 个"
+  },
+  {
+   "name": "axe（WCAG 2.1 AA）无违规",
+   "ok": true,
+   "detail": "0 项违规，32 条规则通过"
+  },
+  {
+   "name": "1440px 页面无横向溢出",
+   "ok": true,
+   "detail": "scrollWidth 1440 / 视口 1440，高度 26900"
+  },
+  {
+   "name": "1440px 页面脚本错误为 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "对外请求为 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "没有 4xx/5xx 资源",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "390px 台账显示 29 条",
+   "ok": true,
+   "detail": "29 条"
+  },
+  {
+   "name": "390px 页面无横向溢出",
+   "ok": true,
+   "detail": "scrollWidth 390 / 视口 390"
+  },
+  {
+   "name": "390px 章节菜单可打开",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "390px 点击章节后菜单收起",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "390px 拆账台示例 2 正常",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "390px 采购方类型分布渲染",
+   "ok": true,
+   "detail": "8 条"
+  },
+  {
+   "name": "390px 页面脚本错误为 0",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}
